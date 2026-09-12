@@ -1,3 +1,17 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:0cd648c136d2be9f1b5d47b81c18fa0a6ceaf59f751e3c6101ac03739a67500d
-size 392
+[Unit]
+Description=AZKPOP Backend Service
+After=network.target
+
+[Service]
+Type=simple
+User={{USER}}
+WorkingDirectory={{APP_DIR}}/server
+ExecStart=/usr/bin/node server.js
+Restart=always
+RestartSec=5
+StandardOutput=append:{{APP_DIR}}/logs/backend.log
+StandardError=append:{{APP_DIR}}/logs/backend-error.log
+Environment=NODE_ENV=production
+
+[Install]
+WantedBy=multi-user.target

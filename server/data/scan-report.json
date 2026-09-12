@@ -1,3 +1,349 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:e4c89a1e36b5091f2cd99a1f0816692477eb82710262321a96a220e582a2fbac
-size 16529
+{
+  "scanTime": "2026-08-27T05:22:08.724Z",
+  "albums": [
+    {
+      "albumId": "album-1",
+      "albumDir": "/disk/deploy/projects/azkpop/server/public/assets/albums/album-1",
+      "files": [
+        {
+          "fileName": "30adcbef76094b36acaff67f27946bd98d1001e93752-1780079403343-767360188.webp",
+          "filePath": "/disk/deploy/projects/azkpop/server/public/assets/albums/album-1/30adcbef76094b36acaff67f27946bd98d1001e93752-1780079403343-767360188.webp",
+          "fileUrl": "/assets/albums/album-1/30adcbef76094b36acaff67f27946bd98d1001e93752-1780079403343-767360188.webp",
+          "fileSize": 33522,
+          "fileSizeFormatted": "32.74 KB",
+          "extension": ".webp",
+          "mimeType": "image/webp",
+          "type": "image",
+          "createdAt": "2026-07-28T15:23:27.798Z",
+          "modifiedAt": "2026-05-29T18:30:04.000Z",
+          "accessedAt": "2026-08-26T15:26:07.536Z",
+          "isDirectory": false
+        },
+        {
+          "fileName": "Supernova___aespa-1780079327661-737003876.flac",
+          "filePath": "/disk/deploy/projects/azkpop/server/public/assets/albums/album-1/Supernova___aespa-1780079327661-737003876.flac",
+          "fileUrl": "/assets/albums/album-1/Supernova___aespa-1780079327661-737003876.flac",
+          "fileSize": 26703130,
+          "fileSizeFormatted": "25.47 MB",
+          "extension": ".flac",
+          "mimeType": "audio/flac",
+          "type": "audio",
+          "createdAt": "2026-07-28T15:23:27.910Z",
+          "modifiedAt": "2026-05-29T18:28:48.000Z",
+          "accessedAt": "2026-08-26T15:26:07.536Z",
+          "isDirectory": false
+        },
+        {
+          "fileName": "aespa___Armageddon___MV_00_00_07_00_03_21-1780081563193-69137514.mp3",
+          "filePath": "/disk/deploy/projects/azkpop/server/public/assets/albums/album-1/aespa___Armageddon___MV_00_00_07_00_03_21-1780081563193-69137514.mp3",
+          "fileUrl": "/assets/albums/album-1/aespa___Armageddon___MV_00_00_07_00_03_21-1780081563193-69137514.mp3",
+          "fileSize": 4666796,
+          "fileSizeFormatted": "4.45 MB",
+          "extension": ".mp3",
+          "mimeType": "audio/mpeg",
+          "type": "audio",
+          "createdAt": "2026-07-28T15:23:27.798Z",
+          "modifiedAt": "2026-05-29T19:06:04.000Z",
+          "accessedAt": "2026-08-26T15:26:07.516Z",
+          "isDirectory": false
+        }
+      ],
+      "audioCount": 2,
+      "imageCount": 1,
+      "metaCount": 0,
+      "totalSize": 31403448,
+      "totalSizeFormatted": "29.95 MB"
+    },
+    {
+      "albumId": "album-1780076616452-817fb078",
+      "albumDir": "/disk/deploy/projects/azkpop/server/public/assets/albums/album-1780076616452-817fb078",
+      "files": [
+        {
+          "fileName": "DM_20260529224222_001-1780076616463-363757867.webp",
+          "filePath": "/disk/deploy/projects/azkpop/server/public/assets/albums/album-1780076616452-817fb078/DM_20260529224222_001-1780076616463-363757867.webp",
+          "fileUrl": "/assets/albums/album-1780076616452-817fb078/DM_20260529224222_001-1780076616463-363757867.webp",
+          "fileSize": 63312,
+          "fileSizeFormatted": "61.83 KB",
+          "extension": ".webp",
+          "mimeType": "image/webp",
+          "type": "image",
+          "createdAt": "2026-07-28T15:23:28.374Z",
+          "modifiedAt": "2026-05-29T17:43:38.000Z",
+          "accessedAt": "2026-08-26T15:26:07.392Z",
+          "isDirectory": false
+        },
+        {
+          "fileName": "Flights__Not_Feelings___aespa-1780079110470-532473111.flac",
+          "filePath": "/disk/deploy/projects/azkpop/server/public/assets/albums/album-1780076616452-817fb078/Flights__Not_Feelings___aespa-1780079110470-532473111.flac",
+          "fileUrl": "/assets/albums/album-1780076616452-817fb078/Flights__Not_Feelings___aespa-1780079110470-532473111.flac",
+          "fileSize": 24739886,
+          "fileSizeFormatted": "23.59 MB",
+          "extension": ".flac",
+          "mimeType": "audio/flac",
+          "type": "audio",
+          "createdAt": "2026-07-28T15:23:28.378Z",
+          "modifiedAt": "2026-05-29T18:25:12.000Z",
+          "accessedAt": "2026-08-26T15:26:07.324Z",
+          "isDirectory": false
+        },
+        {
+          "fileName": "Flowers___aespa-1780079110316-162227790.flac",
+          "filePath": "/disk/deploy/projects/azkpop/server/public/assets/albums/album-1780076616452-817fb078/Flowers___aespa-1780079110316-162227790.flac",
+          "fileUrl": "/assets/albums/album-1780076616452-817fb078/Flowers___aespa-1780079110316-162227790.flac",
+          "fileSize": 25373441,
+          "fileSizeFormatted": "24.2 MB",
+          "extension": ".flac",
+          "mimeType": "audio/flac",
+          "type": "audio",
+          "createdAt": "2026-07-28T15:23:28.806Z",
+          "modifiedAt": "2026-05-29T18:25:12.000Z",
+          "accessedAt": "2026-08-26T15:26:07.276Z",
+          "isDirectory": false
+        },
+        {
+          "fileName": "Just_Another_Girl___aespa-1780079110238-892306217.flac",
+          "filePath": "/disk/deploy/projects/azkpop/server/public/assets/albums/album-1780076616452-817fb078/Just_Another_Girl___aespa-1780079110238-892306217.flac",
+          "fileUrl": "/assets/albums/album-1780076616452-817fb078/Just_Another_Girl___aespa-1780079110238-892306217.flac",
+          "fileSize": 25951217,
+          "fileSizeFormatted": "24.75 MB",
+          "extension": ".flac",
+          "mimeType": "audio/flac",
+          "type": "audio",
+          "createdAt": "2026-07-28T15:23:29.250Z",
+          "modifiedAt": "2026-05-29T18:25:12.000Z",
+          "accessedAt": "2026-08-26T15:26:07.368Z",
+          "isDirectory": false
+        },
+        {
+          "fileName": "Kill_It___aespa-1780079110392-572570368.flac",
+          "filePath": "/disk/deploy/projects/azkpop/server/public/assets/albums/album-1780076616452-817fb078/Kill_It___aespa-1780079110392-572570368.flac",
+          "fileUrl": "/assets/albums/album-1780076616452-817fb078/Kill_It___aespa-1780079110392-572570368.flac",
+          "fileSize": 28912115,
+          "fileSizeFormatted": "27.57 MB",
+          "extension": ".flac",
+          "mimeType": "audio/flac",
+          "type": "audio",
+          "createdAt": "2026-07-28T15:23:29.702Z",
+          "modifiedAt": "2026-05-29T18:25:12.000Z",
+          "accessedAt": "2026-08-26T15:26:07.348Z",
+          "isDirectory": false
+        },
+        {
+          "fileName": "Pink_Hoodie___aespa-1780079110538-659572803.flac",
+          "filePath": "/disk/deploy/projects/azkpop/server/public/assets/albums/album-1780076616452-817fb078/Pink_Hoodie___aespa-1780079110538-659572803.flac",
+          "fileUrl": "/assets/albums/album-1780076616452-817fb078/Pink_Hoodie___aespa-1780079110538-659572803.flac",
+          "fileSize": 20324481,
+          "fileSizeFormatted": "19.38 MB",
+          "extension": ".flac",
+          "mimeType": "audio/flac",
+          "type": "audio",
+          "createdAt": "2026-07-28T15:23:30.214Z",
+          "modifiedAt": "2026-05-29T18:25:12.000Z",
+          "accessedAt": "2026-08-26T15:26:07.300Z",
+          "isDirectory": false
+        },
+        {
+          "fileName": "Whiplash___aespa-1780076616470-399167405.flac",
+          "filePath": "/disk/deploy/projects/azkpop/server/public/assets/albums/album-1780076616452-817fb078/Whiplash___aespa-1780076616470-399167405.flac",
+          "fileUrl": "/assets/albums/album-1780076616452-817fb078/Whiplash___aespa-1780076616470-399167405.flac",
+          "fileSize": 25274562,
+          "fileSizeFormatted": "24.1 MB",
+          "extension": ".flac",
+          "mimeType": "audio/flac",
+          "type": "audio",
+          "createdAt": "2026-07-28T15:23:30.566Z",
+          "modifiedAt": "2026-05-29T17:43:38.000Z",
+          "accessedAt": "2026-08-26T15:26:07.392Z",
+          "isDirectory": false
+        }
+      ],
+      "audioCount": 6,
+      "imageCount": 1,
+      "metaCount": 0,
+      "totalSize": 150639014,
+      "totalSizeFormatted": "143.66 MB"
+    },
+    {
+      "albumId": "album-1780079686188-a2fe64cf",
+      "albumDir": "/disk/deploy/projects/azkpop/server/public/assets/albums/album-1780079686188-a2fe64cf",
+      "files": [
+        {
+          "fileName": "Dirty_Work___aespa-1780079686201-616770037.mp3",
+          "filePath": "/disk/deploy/projects/azkpop/server/public/assets/albums/album-1780079686188-a2fe64cf/Dirty_Work___aespa-1780079686201-616770037.mp3",
+          "fileUrl": "/assets/albums/album-1780079686188-a2fe64cf/Dirty_Work___aespa-1780079686201-616770037.mp3",
+          "fileSize": 7214705,
+          "fileSizeFormatted": "6.88 MB",
+          "extension": ".mp3",
+          "mimeType": "audio/mpeg",
+          "type": "audio",
+          "createdAt": "2026-07-28T15:23:31.010Z",
+          "modifiedAt": "2026-05-29T18:34:48.000Z",
+          "accessedAt": "2026-08-26T15:26:07.492Z",
+          "isDirectory": false
+        },
+        {
+          "fileName": "b3fb43166d224f4a20a46387f2ad87529822720e7b56-1780079686196-281536125.webp",
+          "filePath": "/disk/deploy/projects/azkpop/server/public/assets/albums/album-1780079686188-a2fe64cf/b3fb43166d224f4a20a46387f2ad87529822720e7b56-1780079686196-281536125.webp",
+          "fileUrl": "/assets/albums/album-1780079686188-a2fe64cf/b3fb43166d224f4a20a46387f2ad87529822720e7b56-1780079686196-281536125.webp",
+          "fileSize": 62900,
+          "fileSizeFormatted": "61.43 KB",
+          "extension": ".webp",
+          "mimeType": "image/webp",
+          "type": "image",
+          "createdAt": "2026-07-28T15:23:31.006Z",
+          "modifiedAt": "2026-05-29T18:34:48.000Z",
+          "accessedAt": "2026-08-26T15:26:07.492Z",
+          "isDirectory": false
+        }
+      ],
+      "audioCount": 1,
+      "imageCount": 1,
+      "metaCount": 0,
+      "totalSize": 7277605,
+      "totalSizeFormatted": "6.94 MB"
+    },
+    {
+      "albumId": "album-1780079885656-a528832d",
+      "albumDir": "/disk/deploy/projects/azkpop/server/public/assets/albums/album-1780079885656-a528832d",
+      "files": [
+        {
+          "fileName": "Lemonade_aespa_flac_______________-1780079885695-249540277.flac",
+          "filePath": "/disk/deploy/projects/azkpop/server/public/assets/albums/album-1780079885656-a528832d/Lemonade_aespa_flac_______________-1780079885695-249540277.flac",
+          "fileUrl": "/assets/albums/album-1780079885656-a528832d/Lemonade_aespa_flac_______________-1780079885695-249540277.flac",
+          "fileSize": 18853125,
+          "fileSizeFormatted": "17.98 MB",
+          "extension": ".flac",
+          "mimeType": "audio/flac",
+          "type": "audio",
+          "createdAt": "2026-07-28T15:23:31.530Z",
+          "modifiedAt": "2026-05-29T18:38:06.000Z",
+          "accessedAt": "2026-08-26T15:26:07.468Z",
+          "isDirectory": false
+        },
+        {
+          "fileName": "aespa_WDA__Whole_Different_Animal___feat__G_DRAGON________________3ZPb-1780079885670-98787331.mp3",
+          "filePath": "/disk/deploy/projects/azkpop/server/public/assets/albums/album-1780079885656-a528832d/aespa_WDA__Whole_Different_Animal___feat__G_DRAGON________________3ZPb-1780079885670-98787331.mp3",
+          "fileUrl": "/assets/albums/album-1780079885656-a528832d/aespa_WDA__Whole_Different_Animal___feat__G_DRAGON________________3ZPb-1780079885670-98787331.mp3",
+          "fileSize": 7060477,
+          "fileSizeFormatted": "6.73 MB",
+          "extension": ".mp3",
+          "mimeType": "audio/mpeg",
+          "type": "audio",
+          "createdAt": "2026-07-28T15:23:31.366Z",
+          "modifiedAt": "2026-05-29T18:38:06.000Z",
+          "accessedAt": "2026-08-26T15:26:07.424Z",
+          "isDirectory": false
+        },
+        {
+          "fileName": "aespa___LEMONADE___MV-1780081263243-988443577.mp3",
+          "filePath": "/disk/deploy/projects/azkpop/server/public/assets/albums/album-1780079885656-a528832d/aespa___LEMONADE___MV-1780081263243-988443577.mp3",
+          "fileUrl": "/assets/albums/album-1780079885656-a528832d/aespa___LEMONADE___MV-1780081263243-988443577.mp3",
+          "fileSize": 5356556,
+          "fileSizeFormatted": "5.11 MB",
+          "extension": ".mp3",
+          "mimeType": "audio/mpeg",
+          "type": "audio",
+          "createdAt": "2026-07-28T15:23:31.242Z",
+          "modifiedAt": "2026-05-29T19:01:04.000Z",
+          "accessedAt": "2026-08-26T15:26:07.448Z",
+          "isDirectory": false
+        },
+        {
+          "fileName": "aespa____________SHAKIN__________________-1780081263263-86700082.mp3",
+          "filePath": "/disk/deploy/projects/azkpop/server/public/assets/albums/album-1780079885656-a528832d/aespa____________SHAKIN__________________-1780081263263-86700082.mp3",
+          "fileUrl": "/assets/albums/album-1780079885656-a528832d/aespa____________SHAKIN__________________-1780081263263-86700082.mp3",
+          "fileSize": 2596405,
+          "fileSizeFormatted": "2.48 MB",
+          "extension": ".mp3",
+          "mimeType": "audio/mpeg",
+          "type": "audio",
+          "createdAt": "2026-07-28T15:23:31.178Z",
+          "modifiedAt": "2026-05-29T19:01:04.000Z",
+          "accessedAt": "2026-08-26T15:26:07.416Z",
+          "isDirectory": false
+        },
+        {
+          "fileName": "b151f8198618367adab4407ac42f9cd4b31c87014f5d-1780079885664-714033769.webp",
+          "filePath": "/disk/deploy/projects/azkpop/server/public/assets/albums/album-1780079885656-a528832d/b151f8198618367adab4407ac42f9cd4b31c87014f5d-1780079885664-714033769.webp",
+          "fileUrl": "/assets/albums/album-1780079885656-a528832d/b151f8198618367adab4407ac42f9cd4b31c87014f5d-1780079885664-714033769.webp",
+          "fileSize": 14382,
+          "fileSizeFormatted": "14.04 KB",
+          "extension": ".webp",
+          "mimeType": "image/webp",
+          "type": "image",
+          "createdAt": "2026-07-28T15:23:31.530Z",
+          "modifiedAt": "2026-05-29T18:38:06.000Z",
+          "accessedAt": "2026-08-26T15:26:07.468Z",
+          "isDirectory": false
+        }
+      ],
+      "audioCount": 4,
+      "imageCount": 1,
+      "metaCount": 0,
+      "totalSize": 33880945,
+      "totalSizeFormatted": "32.31 MB"
+    },
+    {
+      "albumId": "album-1780081223522-05aae4cb",
+      "albumDir": "/disk/deploy/projects/azkpop/server/public/assets/albums/album-1780081223522-05aae4cb",
+      "files": [
+        {
+          "fileName": "562c11dfa9ec8a136327a519bd58868fa0ec09fa6a8c-1780081223532-642637790.webp",
+          "filePath": "/disk/deploy/projects/azkpop/server/public/assets/albums/album-1780081223522-05aae4cb/562c11dfa9ec8a136327a519bd58868fa0ec09fa6a8c-1780081223532-642637790.webp",
+          "fileUrl": "/assets/albums/album-1780081223522-05aae4cb/562c11dfa9ec8a136327a519bd58868fa0ec09fa6a8c-1780081223532-642637790.webp",
+          "fileSize": 25016,
+          "fileSizeFormatted": "24.43 KB",
+          "extension": ".webp",
+          "mimeType": "image/webp",
+          "type": "image",
+          "createdAt": "2026-07-28T15:23:31.858Z",
+          "modifiedAt": "2026-05-29T19:00:24.000Z",
+          "accessedAt": "2026-08-26T15:26:07.256Z",
+          "isDirectory": false
+        },
+        {
+          "fileName": "aespa___Rich_Man___MV-1780081223537-920046740.mp3",
+          "filePath": "/disk/deploy/projects/azkpop/server/public/assets/albums/album-1780081223522-05aae4cb/aespa___Rich_Man___MV-1780081223537-920046740.mp3",
+          "fileUrl": "/assets/albums/album-1780081223522-05aae4cb/aespa___Rich_Man___MV-1780081223537-920046740.mp3",
+          "fileSize": 4830380,
+          "fileSizeFormatted": "4.61 MB",
+          "extension": ".mp3",
+          "mimeType": "audio/mpeg",
+          "type": "audio",
+          "createdAt": "2026-07-28T15:23:31.858Z",
+          "modifiedAt": "2026-05-29T19:00:24.000Z",
+          "accessedAt": "2026-08-26T15:26:07.236Z",
+          "isDirectory": false
+        },
+        {
+          "fileName": "aespa___Rich_Man___MV_1780081223537_920046740-1785253823123-458396654.mp3",
+          "filePath": "/disk/deploy/projects/azkpop/server/public/assets/albums/album-1780081223522-05aae4cb/aespa___Rich_Man___MV_1780081223537_920046740-1785253823123-458396654.mp3",
+          "fileUrl": "/assets/albums/album-1780081223522-05aae4cb/aespa___Rich_Man___MV_1780081223537_920046740-1785253823123-458396654.mp3",
+          "fileSize": 4830380,
+          "fileSizeFormatted": "4.61 MB",
+          "extension": ".mp3",
+          "mimeType": "audio/mpeg",
+          "type": "audio",
+          "createdAt": "2026-07-28T15:50:23.128Z",
+          "modifiedAt": "2026-07-28T15:50:23.532Z",
+          "accessedAt": "2026-08-26T15:26:07.256Z",
+          "isDirectory": false
+        }
+      ],
+      "audioCount": 2,
+      "imageCount": 1,
+      "metaCount": 0,
+      "totalSize": 9685776,
+      "totalSizeFormatted": "9.24 MB"
+    }
+  ],
+  "summary": {
+    "totalAlbums": 5,
+    "totalFiles": 20,
+    "totalAudioFiles": 15,
+    "totalImageFiles": 5,
+    "totalMetaFiles": 0,
+    "totalSize": 232886788,
+    "totalSizeFormatted": "222.1 MB"
+  }
+}

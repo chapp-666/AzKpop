@@ -1,3 +1,61 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:cc70298396fa59dfbb6cd0678fedbf58b387cab16c19bfc436620bf05f86bbb7
-size 252
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+# ===== 安全 / 隐私：密钥与运行时数据不上传 =====
+.env
+.env.*
+!.env.example
+node_modules/
+logs/
+*.log
+*.bak
+*.bak.*
+*.bak-*
+*.trashed-*
+.DS_Store
+
+# ===== 媒体文件不纳入版本控制 =====
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.webp
+*.bmp
+*.ico
+*.psd
+*.mp3
+*.mp4
+*.flac
+*.wav
+*.m4a
+*.ogg
+*.webm
+*.mov
+*.ttf
+*.otf
+*.woff
+*.woff2
+*.apk
+*.aab
+*.zip

@@ -1,3 +1,30 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:cfdba92976aa5e112a1031dbc4c005274da31ebe4c144360207b0793cb42dd52
-size 1006
+const Session = require('../models-sqlite/Session');
+
+function authMiddleware(req, res, next) {
+    try {
+        const sessionToken = req.cookies.session_token;
+        if (!sessionToken) {
+            return res.status(401).json({ success: false, message: '未登录' });
+        }
+        
+        const session = Session.findBySessionToken(sessionToken);
+        if (!session) {
+            return res.status(401).json({ success: false, message: '会话已过期' });
+        }
+        
+        const now = new Date();
+        if (new Date(session.expires_at) < now) {
+            Session.delete(sessionToken);
+            return res.status(401).json({ success: false, message: '会话已过期' });
+        }
+        
+        req.userId = session.user_id;
+        req.session = session;
+        next();
+    } catch (error) {
+        console.error('认证中间件错误:', error);
+        res.status(500).json({ success: false, message: '服务器错误' });
+    }
+}
+
+module.exports = authMiddleware;

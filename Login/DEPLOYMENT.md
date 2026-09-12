@@ -4,32 +4,30 @@
 
 本系统采用**共享Cookie + 统一认证服务**的方式实现跨站登录态共享，主要特点：
 
-- **单一数据库**：所有用户数据集中存储在同一个MySQL数据库中
+- **JSON文件存储**：所有用户数据以JSON文件形式存储，无需数据库
 - **统一认证服务**：独立的认证服务处理所有登录、注册、会话管理
 - **跨域Cookie**：通过父域名Cookie实现双站点间的会话共享
 - **邮箱验证码登录**：支持邮箱验证码一键注册/登录
 
-## 二、数据库表结构
+## 二、数据存储说明
 
-### 核心表说明
+### 数据文件位置
+数据存储在 `data/` 目录下，包含以下JSON文件：
 
-1. **users** - 用户主表（全局唯一）
+1. **users.json** - 用户数据
    - 存储用户核心信息：账号、加密密码、昵称、头像等
-   - 账号、邮箱、手机号均有唯一索引，确保全局唯一性
+   - 账号、邮箱、手机号均有唯一性校验
 
-2. **sessions** - 会话表
+2. **sessions.json** - 会话数据
    - 管理所有站点的登录会话
    - 通过session_token和refresh_token双令牌机制
    - 记录登录设备、IP、站点等信息
 
-3. **user_logs** - 操作日志表
+3. **user_logs.json** - 操作日志
    - 记录用户所有关键操作（注册、登录、修改资料等）
    - 便于审计和安全分析
 
-4. **site_config** - 站点配置表
-   - 管理接入的站点信息
-
-5. **email_verifications** - 邮箱验证码临时表
+4. **email_verifications.json** - 邮箱验证码
    - 存储邮箱验证码和过期时间
    - 防止恶意刷取，限制发送频率
 
@@ -82,7 +80,7 @@ COOKIE_SAME_SITE=lax
 
 ### 数据同步机制
 
-- **实时同步**：由于使用同一数据库，用户修改昵称/头像后，两个站点立即生效
+- **实时同步**：由于使用同一数据存储，用户修改昵称/头像后，两个站点立即生效
 - **无需额外同步**：不存在数据不一致问题
 
 ## 四、邮件SMTP配置
@@ -130,7 +128,7 @@ COOKIE_SAME_SITE=lax
 ### 邮件模板
 
 系统自带简洁美观的邮件模板：
-- 标题：【ACAPP 账号验证码】
+- 标题：【AZKPOP 账号验证码】
 - 内容包含6位验证码
 - 有效期：5分钟
 - 自动检测邮箱类型选择SMTP服务器
@@ -139,26 +137,10 @@ COOKIE_SAME_SITE=lax
 
 ### 1. 环境准备
 
-#### 数据库准备
-```bash
-# 创建数据库
-CREATE DATABASE azapp_auth CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
-
-# 导入表结构
-mysql -u root -p azapp_auth < database_schema.sql
-```
-
 #### 配置文件
 复制`.env.example`为`.env`并修改配置：
 
 ```env
-# 数据库配置
-DB_HOST=localhost
-DB_PORT=3306
-DB_USER=your_db_user
-DB_PASSWORD=your_db_password
-DB_NAME=azapp_auth
-
 # JWT密钥（生产环境必须修改！）
 JWT_SECRET=your-very-secure-secret-key-change-this-in-production
 
@@ -318,13 +300,12 @@ fetch('https://auth.your-domain.com/api/auth/check', {
 1. **密码加密**：已使用bcrypt加密，无需额外处理
 2. **HTTPS**：生产环境必须启用HTTPS
 3. **JWT_SECRET**：使用强密钥，定期更换
-4. **SQL注入防护**：使用参数化查询，已内置
-5. **XSS防护**：前端需做好输入输出转义
-6. **会话安全**：
+4. **XSS防护**：前端需做好输入输出转义
+5. **会话安全**：
    - Cookie设置HttpOnly防止XSS窃取
    - 设置Secure仅在HTTPS下传输
    - SameSite防止CSRF攻击
-7. **验证码安全**：
+6. **验证码安全**：
    - 6位纯数字验证码
    - 5分钟有效期
    - 同一邮箱60秒内只能发送一次
@@ -355,3 +336,7 @@ fetch('https://auth.your-domain.com/api/auth/check', {
 - 生产环境务必配置有效的SMTP账号
 - 建议使用专门的服务邮箱而非个人邮箱
 - 注意邮箱服务商的发送频率限制
+
+### 数据备份
+- 定期备份 `data/` 目录下的JSON文件
+- 可以使用 cron 定时任务自动备份

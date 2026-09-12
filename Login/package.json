@@ -1,3 +1,28 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:fe18d2293298f5f06c3fa614b18c84c12efae8b0024c10fbb1938d180ebe3220
-size 712
+{
+  "name": "azapp-unified-auth",
+  "version": "1.0.0",
+  "description": "Azapp统一用户中心 - 支持双站点一号通行",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "auth",
+    "sso",
+    "unified-login"
+  ],
+  "author": "Azapp",
+  "license": "MIT",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cookie-parser": "^1.4.6",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "express-validator": "^7.0.1",
+    "jsonwebtoken": "^9.0.2",
+    "music-metadata": "^11.14.0",
+    "nodemailer": "^6.9.5"
+  }
+}

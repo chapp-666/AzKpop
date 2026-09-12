@@ -1,3 +1,13 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:02fa840cb9dbec0eee6fe854383c75ff008c8b663eeed3cbe1b39e55fdba3161
-size 360
+const fs = require('fs');
+const path = require('path');
+
+const imagePath = path.join(__dirname, '../public/icon.png');
+
+function imageToBase64() {
+    const imageBuffer = fs.readFileSync(imagePath);
+    const base64 = imageBuffer.toString('base64');
+    const dataUrl = `data:image/png;base64,${base64}`;
+    return dataUrl;
+}
+
+module.exports = imageToBase64;

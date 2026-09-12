@@ -1,3 +1,27 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:40731f36c27bcc0eb2fdd91d1daf3d5461da0cb9b44c21a3d82ed0336c9d34c2
-size 421
+import { Outlet } from "react-router-dom";
+import { useEffect } from "react";
+import { Header } from "./Header";
+import { PlayerBar } from "@/components/player/PlayerBar";
+import { useUserStore } from "@/stores";
+
+export function Layout() {
+  const { authChecked, checkAuth } = useUserStore();
+
+  useEffect(() => {
+    if (!authChecked) {
+      checkAuth();
+    }
+  }, [authChecked, checkAuth]);
+
+  return (
+    <div className="min-h-screen bg-surface-50">
+      <Header />
+      <div className="pt-16 pb-24">
+        <main className="max-w-[1800px] mx-auto px-6">
+          <Outlet />
+        </main>
+      </div>
+      <PlayerBar />
+    </div>
+  );
+}

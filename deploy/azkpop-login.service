@@ -1,3 +1,17 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:08ff64fae16417982b00a4fb4abdc6e8d12f85c6f2961d7f32b93e60e5c04ece
-size 390
+[Unit]
+Description=AZKPOP Login Service
+After=network.target
+
+[Service]
+Type=simple
+User={{USER}}
+WorkingDirectory={{APP_DIR}}/Login
+ExecStart=/usr/bin/node server.js
+Restart=always
+RestartSec=5
+StandardOutput=append:{{APP_DIR}}/logs/login.log
+StandardError=append:{{APP_DIR}}/logs/login-error.log
+Environment=NODE_ENV=production
+
+[Install]
+WantedBy=multi-user.target

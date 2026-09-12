@@ -1,3 +1,240 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:4276585f784aa8fd57bb039483872f81982ee354c5486dafe05cdd9d388f00b4
-size 15266
+{
+  "albums": [
+    {
+      "id": "album-1",
+      "name": "Armageddon",
+      "artist": "aespa",
+      "artistId": "artist-1",
+      "cover": "http://192.168.101.69:8000/assets/albums/album-1/30adcbef76094b36acaff67f27946bd98d1001e93752-1780079403343-767360188.webp",
+      "releaseDate": "2024-05-27",
+      "type": "full",
+      "tracks": [
+        {
+          "id": "track-1",
+          "name": "Supernova",
+          "artist": "aespa",
+          "artistId": "artist-1",
+          "albumId": "album-1",
+          "albumName": "Armageddon",
+          "duration": 195,
+          "audioUrl": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3",
+          "cover": "/assets/albums/armageddon/cover.jpg"
+        },
+        {
+          "id": "track-2",
+          "name": "Armageddon",
+          "artist": "aespa",
+          "artistId": "artist-1",
+          "albumId": "album-1",
+          "albumName": "Armageddon",
+          "duration": 203,
+          "audioUrl": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-2.mp3",
+          "cover": "/assets/albums/armageddon/cover.jpg"
+        }
+      ],
+      "description": "aespa 首张正规专辑，展现更加成熟的音乐风格",
+      "isPublished": true
+    },
+    {
+      "id": "album-1780076616452-817fb078",
+      "name": "Whiplash - The 5th Mini Album",
+      "artist": "aespa",
+      "artistId": "artist-1",
+      "cover": "http://192.168.101.69:8000/assets/albums/album-1780076616452-817fb078/DM_20260529224222_001-1780076616463-363757867.webp",
+      "releaseDate": "2024-10-29",
+      "type": "mini",
+      "description": "【Album Introduce】\n\naespa，第五张迷你专辑《Whiplash》于10月21日发行！\n不可阻挡的霸气魅力，主打曲《Whiplash》带来的卡塔西斯！\nHip-hop舞曲∙R&B∙流行，共收录6首歌曲！预告专属音乐色彩！\n\n“全球金曲制造者”aespa(SM ENTERTAINMENT所属)于10月21日发行第五张迷你专辑《Whiplash》。\n\naespa的第五张迷你专辑《Whiplash》由以不可阻挡的霸气魅力为亮点的主打曲《Whiplash》，强烈氛围极为抓耳的Synth音效Hip-hop舞曲，梦幻氛围的R&B，摇滚基调的流行曲等多种曲风构成。\n\n尤其，aespa通过此前发行的正规一辑《Armageddon》刷新各大音乐排行榜最长一位记录等，创下历代级佳绩并席卷狂潮，因此本张专辑的表现也令人期待。\n\n主打曲《Whiplash》，这次是浩室节奏！展现aespa酷炫霸气的魅力！\n\n主打曲《Whiplash》是一首以迅猛的贝斯音效和浩室节奏为特点的舞曲，歌词表达了不受框架束缚，以自己的标准无畏前进，不论走到何处都颠覆格局的aespa的霸气魅力，极简的音轨和令人上瘾的Topline由成员们酷炫而又充满个性的歌声进行诠释，增添了聆听趣味。\n\n而收录曲《Kill It》则是一首以抓耳的标志性Synth和华丽的歌声为亮点的Hip-hop舞曲，歌曲将面向无理批判之人发出的警告，以强烈的Rap和歌声进行表达。\n\n同时，《Flights, Not Feelings》是一首复古而神秘的音轨和梦幻般的歌声完美融合而极具魅力的R&B歌曲，歌词蕴含着“抛开坏情绪，自由享受生活”的积极内容，是一首可以感受到此前未曾尝试的aespa全新歌声的歌曲。\n\n还有承载“要爱自己原本的样子，拿出自信”信息的Hip-hop舞曲《Pink Hoodie》；将陷入爱情的感情以花进行比喻的另类R&B歌曲《Flowers》；向背叛的恋人发出警告的流行摇滚歌曲《Just Another Girl》等，共收录6首歌曲，可以充分感受到专属于aespa的独特色彩。\n\n【Album Review】\n\n01 Whiplash\nKorean Lyrics by Leslie (XYXX)\nComposed by Marcus “MarcLo” Lomax, Neil Ormandy, Rosina \"Soaky Siren\" Russell, Lewis Jankel\nArranged by Lewis Jankel, Neil Ormandy\n\n主打曲《Whiplash》是一首以迅猛的贝斯音效和浩室节奏为特点的舞曲，歌词表达了不受框架束缚，以自己的标准无畏前进，不论走到何处都颠覆格局的aespa的霸气魅力，极简的音轨和令人上瘾的Topline由成员们酷炫而又充满魅力的歌声进行诠释，增添了聆听趣味。\n\n02 Kill It\nKorean Lyrics by 현지원\nComposed by IMLAY, EJAE, Kirsten Collins\nArranged by IMLAY\n\n《Kill It》是一首以抓耳的标志性Synth和华丽的歌声为亮点的Hip-hop舞曲，歌曲将面向无理批判之人发出的警告，以强烈的Rap和歌声进行表达。\n\n03 Flights, Not Feelings\nKorean Lyrics by 이혜윰(Jamfactory)\nComposed by HONEY NOISE (THE HUB), Brown Panda (THE HUB), Frankie Day (THE HUB), Chanti (THE HUB)\nArranged by HONEY NOISE (THE HUB), Brown Panda (THE HUB)\n\n《Flights, Not Feelings》是一首复古而神秘的音轨和梦幻般的歌声完美融合而极具魅力的R&B歌曲，歌词蕴含着“抛开坏情绪，自由享受生活”的积极内容，是一首可以感受到此前未曾尝试的aespa全新歌声的歌曲。\n\n04 Pink Hoodie\nKorean Lyrics by 이은화(153/Joombas)\nComposed by Didrik Thott, Sebastian Thott, Maria Marcus\nArranged by Sebastian Thott\n\n《Pink Hoodie》是一首以充满个性的Synth音效和充满能量的Bassline为亮点的Hip-hop舞曲，歌词有趣地将“不要迎合他人的视线，要爱自己原本的样子，拿出自信”的信息以Pink Hoodie进行比喻，令人印象深刻。\n\n05 Flowers\nKorean Lyrics by 지예원(153/Joombas)\nComposed by Sofia Kay, Chantry Johnson, Noémie Legrand\nArranged by Chantry Johnson\n\n《Flowers》是一首以干练音效的吉他Riff为亮点的另类R&B歌曲，将陷入爱情的感情以花进行比喻的歌词和aespa梦幻般的歌声完美融合，可以充分感受到感性魅力。\n\n06 Just Another Girl\nKorean Lyrics by 이스란\nComposed by Fabian Torsson, Moa “Cazzi Opeia” Carlebecker, Ellen Berg, Nermin Harambasic\nArranged by Phat Fabe\n\n《Just Another Girl》是一首以粗犷的吉他音效和清凉的歌声为亮点的流行摇滚歌曲，用活泼的感性表达爽快地摆脱背叛的恋人并向其发出警告的信息。",
+      "tracks": [],
+      "isPublished": true,
+      "createdAt": "2026-05-29T17:43:36.667Z",
+      "popularity": 0
+    },
+    {
+      "id": "album-1780079686188-a2fe64cf",
+      "name": "Dirty Work",
+      "artist": "aespa",
+      "artistId": "artist-1",
+      "cover": "http://192.168.101.69:8000/assets/albums/album-1780079686188-a2fe64cf/b3fb43166d224f4a20a46387f2ad87529822720e7b56-1780079686196-281536125.webp",
+      "releaseDate": "2025-06-27",
+      "type": "single",
+      "description": "《Dirty Work》是韩国女子演唱组合aespa演唱的歌曲，由韩国SM娱乐有限公司于2025年6月27日发行，收录在组合发布的首张单曲专辑《Dirty Work》中 [1]。\n《Dirty Work》是一首以抓耳的合成器贝斯和酷感的声音旋律为特色的舞曲，传达主体信息的歌词结合酷而放松的氛围。《Dirty Work》的编舞将爆发的力量与性感的对比张力发挥得淋漓尽致。歌曲视频在HYUNDAI STEEL唐津制铁所中拍摄，打造出更为浓烈的“铁味”背景 [2]。\n截至2025年6月27日，《Dirty Work》预售量突破约101万张，是aespa第六张百万销量的专辑",
+      "tracks": [],
+      "isPublished": true,
+      "createdAt": "2026-05-29T18:34:46.229Z",
+      "popularity": 0
+    },
+    {
+      "id": "album-1780079885656-a528832d",
+      "name": "Lemonade",
+      "artist": "aespa",
+      "artistId": "artist-1",
+      "cover": "http://192.168.101.69:8000/assets/albums/album-1780079885656-a528832d/b151f8198618367adab4407ac42f9cd4b31c87014f5d-1780079885664-714033769.webp",
+      "releaseDate": "2026-05-29",
+      "type": "full",
+      "description": "",
+      "tracks": [],
+      "isPublished": true,
+      "createdAt": "2026-05-29T18:38:05.749Z",
+      "popularity": 0
+    },
+    {
+      "id": "album-1780081223522-05aae4cb",
+      "name": "Rich Man",
+      "artist": "aespa",
+      "artistId": "artist-1",
+      "cover": "http://192.168.101.69:8000/assets/albums/album-1780081223522-05aae4cb/562c11dfa9ec8a136327a519bd58868fa0ec09fa6a8c-1780081223532-642637790.webp",
+      "releaseDate": "2025-09-05",
+      "type": "single",
+      "description": "",
+      "tracks": [],
+      "isPublished": true,
+      "createdAt": "2026-05-29T19:00:23.553Z",
+      "popularity": 0
+    }
+  ],
+  "tracks": [
+    {
+      "id": "track-1780079110595-0",
+      "name": "Whiplash",
+      "artist": "aespa",
+      "artistId": "artist-1",
+      "albumId": "album-1780076616452-817fb078",
+      "albumName": "Whiplash - The 5th Mini Album",
+      "duration": 183,
+      "audioUrl": "http://192.168.101.69:8000/assets/albums/album-1780076616452-817fb078/Whiplash___aespa-1780076616470-399167405.flac",
+      "cover": "http://192.168.101.69:8000/assets/albums/album-1780076616452-817fb078/DM_20260529224222_001-1780076616463-363757867.webp"
+    },
+    {
+      "id": "track-1780079110595-1",
+      "name": "Just Another Girl",
+      "artist": "aespa",
+      "artistId": "artist-1",
+      "albumId": "album-1780076616452-817fb078",
+      "albumName": "Whiplash - The 5th Mini Album",
+      "duration": 184,
+      "audioUrl": "http://192.168.101.69:8000/assets/albums/album-1780076616452-817fb078/Just_Another_Girl___aespa-1780079110238-892306217.flac",
+      "cover": "http://192.168.101.69:8000/assets/albums/album-1780076616452-817fb078/DM_20260529224222_001-1780076616463-363757867.webp"
+    },
+    {
+      "id": "track-1780079110595-2",
+      "name": "Flowers",
+      "artist": "aespa",
+      "artistId": "artist-1",
+      "albumId": "album-1780076616452-817fb078",
+      "albumName": "Whiplash - The 5th Mini Album",
+      "duration": 191,
+      "audioUrl": "http://192.168.101.69:8000/assets/albums/album-1780076616452-817fb078/Flowers___aespa-1780079110316-162227790.flac",
+      "cover": "http://192.168.101.69:8000/assets/albums/album-1780076616452-817fb078/DM_20260529224222_001-1780076616463-363757867.webp"
+    },
+    {
+      "id": "track-1780079110595-3",
+      "name": "Kill It",
+      "artist": "aespa",
+      "artistId": "artist-1",
+      "albumId": "album-1780076616452-817fb078",
+      "albumName": "Whiplash - The 5th Mini Album",
+      "duration": 200,
+      "audioUrl": "http://192.168.101.69:8000/assets/albums/album-1780076616452-817fb078/Kill_It___aespa-1780079110392-572570368.flac",
+      "cover": "http://192.168.101.69:8000/assets/albums/album-1780076616452-817fb078/DM_20260529224222_001-1780076616463-363757867.webp"
+    },
+    {
+      "id": "track-1780079110595-4",
+      "name": "Flights, Not Feelings",
+      "artist": "aespa",
+      "artistId": "artist-1",
+      "albumId": "album-1780076616452-817fb078",
+      "albumName": "Whiplash - The 5th Mini Album",
+      "duration": 182,
+      "audioUrl": "http://192.168.101.69:8000/assets/albums/album-1780076616452-817fb078/Flights__Not_Feelings___aespa-1780079110470-532473111.flac",
+      "cover": "http://192.168.101.69:8000/assets/albums/album-1780076616452-817fb078/DM_20260529224222_001-1780076616463-363757867.webp"
+    },
+    {
+      "id": "track-1780079110595-5",
+      "name": "Pink Hoodie",
+      "artist": "aespa",
+      "artistId": "artist-1",
+      "albumId": "album-1780076616452-817fb078",
+      "albumName": "Whiplash - The 5th Mini Album",
+      "duration": 147,
+      "audioUrl": "http://192.168.101.69:8000/assets/albums/album-1780076616452-817fb078/Pink_Hoodie___aespa-1780079110538-659572803.flac",
+      "cover": "http://192.168.101.69:8000/assets/albums/album-1780076616452-817fb078/DM_20260529224222_001-1780076616463-363757867.webp"
+    },
+    {
+      "id": "track-1780079686238-0",
+      "name": "Dirty Work",
+      "artist": "aespa",
+      "artistId": "artist-1",
+      "albumId": "album-1780079686188-a2fe64cf",
+      "albumName": "Dirty Work",
+      "duration": 180,
+      "audioUrl": "http://192.168.101.69:8000/assets/albums/album-1780079686188-a2fe64cf/Dirty_Work___aespa-1780079686201-616770037.mp3",
+      "cover": "http://192.168.101.69:8000/assets/albums/album-1780079686188-a2fe64cf/b3fb43166d224f4a20a46387f2ad87529822720e7b56-1780079686196-281536125.webp"
+    },
+    {
+      "id": "track-1780081223565-0",
+      "name": "Rich Man",
+      "artist": "aespa",
+      "artistId": "artist-1",
+      "albumId": "album-1780081223522-05aae4cb",
+      "albumName": "Rich Man",
+      "duration": 201,
+      "audioUrl": "http://192.168.101.69:8000/assets/albums/album-1780081223522-05aae4cb/aespa___Rich_Man___MV-1780081223537-920046740.mp3",
+      "cover": "http://192.168.101.69:8000/assets/albums/album-1780081223522-05aae4cb/562c11dfa9ec8a136327a519bd58868fa0ec09fa6a8c-1780081223532-642637790.webp"
+    },
+    {
+      "id": "track-1780081263273-0",
+      "name": "WDA (Whole Different Animal)",
+      "artist": "aespa",
+      "artistId": "artist-1",
+      "albumId": "album-1780079885656-a528832d",
+      "albumName": "Lemonade",
+      "duration": 174,
+      "audioUrl": "http://192.168.101.69:8000/assets/albums/album-1780079885656-a528832d/aespa_WDA__Whole_Different_Animal___feat__G_DRAGON________________3ZPb-1780079885670-98787331.mp3",
+      "cover": "http://192.168.101.69:8000/assets/albums/album-1780079885656-a528832d/b151f8198618367adab4407ac42f9cd4b31c87014f5d-1780079885664-714033769.webp"
+    },
+    {
+      "id": "track-1780081263273-1",
+      "name": "LEMONADE",
+      "artist": "aespa",
+      "artistId": "artist-1",
+      "albumId": "album-1780079885656-a528832d",
+      "albumName": "Lemonade",
+      "duration": 191,
+      "audioUrl": "http://192.168.101.69:8000/assets/albums/album-1780079885656-a528832d/aespa___LEMONADE___MV-1780081263243-988443577.mp3",
+      "cover": "http://192.168.101.69:8000/assets/albums/album-1780079885656-a528832d/b151f8198618367adab4407ac42f9cd4b31c87014f5d-1780079885664-714033769.webp"
+    },
+    {
+      "id": "track-1780081263273-2",
+      "name": "SHAKIN",
+      "artist": "aespa",
+      "artistId": "artist-1",
+      "albumId": "album-1780079885656-a528832d",
+      "albumName": "Lemonade",
+      "duration": 162,
+      "audioUrl": "http://192.168.101.69:8000/assets/albums/album-1780079885656-a528832d/aespa____________SHAKIN__________________-1780081263263-86700082.mp3",
+      "cover": "http://192.168.101.69:8000/assets/albums/album-1780079885656-a528832d/b151f8198618367adab4407ac42f9cd4b31c87014f5d-1780079885664-714033769.webp"
+    },
+    {
+      "id": "track-1780081563223-0",
+      "name": "Supernova",
+      "artist": "aespa",
+      "artistId": "artist-1",
+      "albumId": "album-1",
+      "albumName": "Armageddon",
+      "duration": 179,
+      "audioUrl": "http://192.168.101.69:8000/assets/albums/album-1/Supernova___aespa-1780079327661-737003876.flac",
+      "cover": "http://192.168.101.69:8000/assets/albums/album-1/30adcbef76094b36acaff67f27946bd98d1001e93752-1780079403343-767360188.webp"
+    },
+    {
+      "id": "track-1780081563223-1",
+      "name": "Armageddon",
+      "artist": "aespa",
+      "artistId": "artist-1",
+      "albumId": "album-1",
+      "albumName": "Armageddon",
+      "duration": 194,
+      "audioUrl": "http://192.168.101.69:8000/assets/albums/album-1/aespa___Armageddon___MV_00_00_07_00_03_21-1780081563193-69137514.mp3",
+      "cover": "http://192.168.101.69:8000/assets/albums/album-1/30adcbef76094b36acaff67f27946bd98d1001e93752-1780079403343-767360188.webp"
+    }
+  ]
+}

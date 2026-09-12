@@ -1,3 +1,17 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:6e3d62e65dc3628667fd42e6c190de8d16423f1972e841d7812398b4b940f62d
-size 463
+[Unit]
+Description=AZKPOP Frontend Service
+After=network.target azkpop-backend.service azkpop-login.service
+
+[Service]
+Type=simple
+User={{USER}}
+WorkingDirectory={{APP_DIR}}
+ExecStart=/usr/bin/npm run preview -- --host 0.0.0.0 --port 5173
+Restart=always
+RestartSec=5
+StandardOutput=append:{{APP_DIR}}/logs/frontend.log
+StandardError=append:{{APP_DIR}}/logs/frontend-error.log
+Environment=NODE_ENV=production
+
+[Install]
+WantedBy=multi-user.target

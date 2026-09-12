@@ -1,0 +1,29 @@
+[
+  {
+    "id": "ann-1",
+    "albumId": "album-1780079686188-a2fe64cf",
+    "albumName": "Dirty Work",
+    "artist": "aespa",
+    "cover": "http://192.168.101.69:8000/assets/albums/album-1780079686188-a2fe64cf/b3fb43166d224f4a20a46387f2ad87529822720e7b56-1780079686196-281536125.webp",
+    "releaseDate": "2025-06-27",
+    "title": "aespa 最新单曲 Dirty Work 发布"
+  },
+  {
+    "id": "ann-2",
+    "albumId": "album-1780079885656-a528832d",
+    "albumName": "Lemonade",
+    "artist": "aespa",
+    "cover": "http://192.168.101.69:8000/assets/albums/album-1780079885656-a528832d/b151f8198618367adab4407ac42f9cd4b31c87014f5d-1780079885664-714033769.webp",
+    "releaseDate": "2026-05-29",
+    "title": "aespa 迷你专辑 Lemonade 来袭"
+  },
+  {
+    "id": "ann-3",
+    "albumId": "album-1780076616452-817fb078",
+    "albumName": "Whiplash - The 5th Mini Album",
+    "artist": "aespa",
+    "cover": "http://192.168.101.69:8000/assets/albums/album-1780076616452-817fb078/DM_20260529224222_001-1780076616463-363757867.webp",
+    "releaseDate": "2024-10-29",
+    "title": "aespa Whiplash 迷你专辑发布"
+  }
+]

@@ -5,35 +5,39 @@
 ## 项目结构
 
 ```
-AzappLogin/
-├── config/
-│   └── database.js          # 数据库连接配置
+Login/
 ├── models/
 │   ├── User.js              # 用户模型
 │   ├── Session.js           # 会话模型
-│   └── UserLog.js           # 用户日志模型
+│   ├── UserLog.js           # 用户日志模型
+│   └── EmailVerification.js # 邮箱验证模型
 ├── routes/
 │   └── auth.js              # 认证路由
 ├── middleware/
 │   └── auth.js              # 认证中间件
 ├── utils/
 │   ├── crypto.js            # 加密工具
-│   └── jwt.js               # JWT工具
-├── database_schema.sql      # 数据库表结构
+│   ├── email.js             # 邮件服务
+│   └── image-to-base64.js   # 图片转换工具
+├── data/                     # JSON数据存储
+├── public/
+│   ├── login.html           # 登录页面
+│   └── icon.png             # 图标
 ├── server.js                # 主服务入口
 ├── package.json
 ├── .env.example             # 环境变量示例
-├── DEPLOYMENT.md            # 详细部署文档
 └── README.md
 ```
 
 ## 核心特性
 
-- ✅ **统一用户数据库** - 全局唯一用户表，账号全局唯一
+- ✅ **统一用户数据** - 全局唯一用户，账号全局唯一
 - ✅ **跨站登录共享** - 一处登录，全平台保持登录状态
 - ✅ **实时数据同步** - 昵称/头像修改实时同步，无数据不一致
 - ✅ **密码安全加密** - bcrypt加盐加密存储
 - ✅ **基础安全防护** - 防越权、会话管理、操作日志
+- ✅ **JSON文件存储** - 无需数据库，开箱即用
+- ✅ **邮箱验证码登录** - 支持邮箱验证码注册/登录
 
 ## 快速开始
 
@@ -48,21 +52,11 @@ npm install
 复制 `.env.example` 为 `.env` 并修改配置：
 
 ```env
-DB_HOST=localhost
-DB_USER=root
-DB_PASSWORD=your_password
-DB_NAME=azapp_auth
 JWT_SECRET=your-secret-key
 COOKIE_DOMAIN=.your-domain.com
 ```
 
-### 3. 导入数据库
-
-```bash
-mysql -u root -p < database_schema.sql
-```
-
-### 4. 启动服务
+### 3. 启动服务
 
 ```bash
 npm start
@@ -80,15 +74,16 @@ npm start
 | /api/auth/password | PUT | 修改密码 |
 | /api/auth/refresh | POST | 刷新会话 |
 | /api/auth/check | GET | 检查登录状态 |
-
-详细文档请查看 [DEPLOYMENT.md](./DEPLOYMENT.md)
+| /api/auth/send-code | POST | 发送邮箱验证码 |
+| /api/auth/login-with-code | POST | 邮箱验证码登录/注册 |
 
 ## 技术栈
 
 - Node.js + Express
-- MySQL
+- JSON 文件存储
 - bcryptjs（密码加密）
 - cookie-parser（Cookie管理）
+- nodemailer（邮件服务）
 
 ## 许可证
 
